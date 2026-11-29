@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 금고 안전한 공유 링크 안내(클립포아 06.백업복구 §5-0 7번, 2026-11-29 공유 4묶음).
+       앱이 있으면 안드로이드 앱 링크로 바로 열리고(.well-known/assetlinks.json), 이 페이지는 앱이 없거나
+       링크가 앱으로 바로 열리지 않을 때만 보임. 내용(드라이브 파일 정보)은 주소의 # 뒤에 있어
+       브라우저가 서버로 보내지 않음: 이 페이지도 어디에도 보내지 않고, [클립포아로 열기]에 그대로 넘기기만 함 -->
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>클립포아로 열어 주세요 · Open in Clipoa</title>
+  <style>
+    :root { --bg:#ffffff; --fg:#1f2328; --muted:#59636e; --line:#d1d9e0; --link:#0969da; --btn:#2563eb; --btnfg:#ffffff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0d1117; --fg:#e6edf3; --muted:#9198a1; --line:#3d444d; --link:#4493f8; --btn:#4493f8; --btnfg:#0d1117; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg);
+      font-family:-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+      font-size:17px; line-height:1.7; word-break:keep-all; overflow-wrap:break-word; }
+    main { max-width:520px; margin:0 auto; padding:48px 20px 64px; text-align:center; }
+    .lock { width:64px; height:64px; margin:0 auto 16px; border-radius:20px; background:rgba(37,99,235,.12);
+      display:flex; align-items:center; justify-content:center; }
+    h1 { font-size:22px; line-height:1.4; margin:0 0 8px; }
+    p { margin:0 0 12px; }
+    .muted { color:var(--muted); font-size:15px; }
+    .btn { display:flex; align-items:center; justify-content:center; gap:8px; width:100%; min-height:52px;
+      margin:12px 0 0; border-radius:14px; font-size:16px; font-weight:700; text-decoration:none; }
+    .primary { background:var(--btn); color:var(--btnfg); }
+    .outline { border:1px solid var(--btn); color:var(--btn); }
+    .en { margin-top:40px; padding-top:20px; border-top:1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="lock" aria-hidden="true">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+    </div>
+    <h1>클립포아로 열어 주세요</h1>
+    <p class="muted">잠긴 공유예요. 클립포아 앱에서 보낸 사람이 따로 알려 준 코드 12자리를 넣으면 열려요.
+      내용은 이 페이지에 보이지 않아요.</p>
+
+    <a id="open" class="btn primary" href="#">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h7v7"/><path d="M10 14 21 3"/><path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg>
+      클립포아로 열기
+    </a>
+    <a class="btn outline" href="https://play.google.com/store/apps/details?id=com.araon.clipoa">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+      Play 스토어에서 받기
+    </a>
+    <p class="muted" style="margin-top:16px">안드로이드 폰에서 열어 주세요.</p>
+
+    <div class="en" lang="en">
+      <h1>Open in Clipoa</h1>
+      <p class="muted">This is a locked share. Open it in the Clipoa app and enter the 12-character code the sender gave you separately.
+        Nothing is shown on this page.</p>
+      <p class="muted">Tap <b>클립포아로 열기</b> (Open in Clipoa) above, or get the app from Google Play.</p>
+    </div>
+  </main>
+  <script>
+    // # 뒤(드라이브 파일 정보)는 서버로 가지 않음. 여기서도 어디에도 보내지 않고, 앱으로 여는 주소에만 붙임.
+    // 앱이 있으면 클립포아로, 없으면 Play 스토어로(안드로이드 intent 주소)
+    (function () {
+      var hash = location.hash || '';
+      var a = document.getElementById('open');
+      var store = 'https://play.google.com/store/apps/details?id=com.araon.clipoa';
+      if (!/^#1\.[A-Za-z0-9_.-]+$/.test(hash)) { a.href = store; return; }
+      a.href = 'intent://araon-apps.github.io/s/' + hash +
+        '#Intent;scheme=https;package=com.araon.clipoa;' +
+        'S.browser_fallback_url=' + encodeURIComponent(store) + ';end';
+    })();
+  </script>
+</body>
+</html>

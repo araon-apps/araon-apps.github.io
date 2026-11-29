@@ -1,0 +1,15 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.araon.clipoa",
+      "sha256_cert_fingerprints": [
+        "2F:2C:51:84:D9:88:83:9C:C8:B9:87:84:2E:C6:52:CC:DF:CA:87:84:D0:CB:14:89:C8:B2:B5:D3:84:93:FB:86",
+        "EB:4B:14:7C:08:C6:76:D2:90:7A:54:50:7A:40:DD:57:16:F8:95:23:CC:0A:7B:64:DD:4B:DD:3B:D4:E4:F8:9A",
+        "E4:93:4E:77:99:DE:2A:00:95:8D:8D:20:71:1C:3D:E6:DF:08:AC:86:59:46:6C:58:D3:11:D1:1A:51:40:17:72",
+        "A9:BF:EB:23:18:4C:2A:B9:5E:BE:B4:87:87:A0:79:A5:7C:9E:28:57:B5:74:CA:E4:79:1C:74:63:DF:C5:F5:D6"
+      ]
+    }
+  }
+]
