@@ -32,54 +32,110 @@
 
     <section id="ko" lang="ko">
       <h2>한국어</h2>
-      <p>클립포아(이하 "앱")는 사용자의 개인정보를 수집하지 않습니다.</p>
-      <h3>1. 수집하는 정보</h3>
-      <p>앱에는 회원가입이 없고, 개발자가 운영하는 서버도 없습니다. 사용자가 저장한 링크 · 제목 · 메모 · 시점 · 폴더 등 모든 자료는 사용자의 휴대폰 안에만 저장되며 개발자에게 전송되지 않습니다.</p>
+      <p>클립포아(이하 "앱")의 개발자는 사용자의 개인정보를 모으지 않습니다. 앱에는 회원가입이 없고, 개발자가 운영하는 서버도 없습니다.</p>
+      <h3>1. 저장하는 정보</h3>
+      <ul>
+        <li>클립: 사용자가 저장한 링크 · 제목 · 메모 · 시작 지점 · 폴더는 사용자의 휴대폰 안에만 저장됩니다.</li>
+        <li>금고: 사진 · 영상 · 녹음 · 파일 · 비밀(로그인 정보, 카드 · 계좌, 토큰 · API 키, 복구 코드, 보안 메모 등)은 휴대폰 안에 암호화해 저장합니다. 금고를 여는 열쇠는 사용자의 패턴 · 텍스트 암호 · 복구 문구와 휴대폰의 보안 칩으로만 만들어지며, 개발자는 금고 내용을 볼 수 없습니다.</li>
+        <li>위 자료는 사용자가 아래 2 · 4 · 5번 기능을 직접 쓸 때를 빼고는 휴대폰 밖으로 나가지 않으며, 개발자에게 전송되지 않습니다.</li>
+      </ul>
       <h3>2. 인터넷 사용</h3>
-      <p>링크를 저장하거나 [가져오기]를 누를 때, 앱이 그 링크의 페이지에 직접 접속해 제목 · 대표 이미지 등 공개된 정보를 가져옵니다. 접속하는 곳은 사용자가 저장한 링크의 사이트와 Google Play뿐입니다. 평생 이용권을 사거나 구매를 복원할 때, 그리고 앱을 열 때 구매 상태를 확인하기 위해 휴대폰의 Google Play에 연결하며, 이는 Google의 정책을 따릅니다. 링크의 사이트에는 일반적인 웹 접속처럼 휴대폰의 인터넷 주소(IP) 등 접속 기록이 남을 수 있으며, 이는 각 사이트의 정책을 따릅니다.</p>
+      <p>앱이 접속하는 곳은 다음뿐입니다.</p>
+      <ul>
+        <li>저장한 링크의 사이트: 링크를 저장하거나 [가져오기]를 누를 때, 그 페이지의 제목 · 대표 이미지 등 공개된 정보를 가져옵니다.</li>
+        <li>Google Play: 이용권 · 구독을 사거나 복원할 때, 그리고 앱을 열 때 구매 상태를 확인합니다.</li>
+        <li>Google 계정 · 구글 드라이브: 사용자가 드라이브 백업이나 안전한 공유를 켤 때만 연결합니다(4 · 5번).</li>
+        <li>아라온 웹 페이지(araon-apps.github.io): 안전한 공유 링크를 열 때. 링크의 <code>#</code> 뒤 정보(공유를 여는 값)는 웹 페이지로 전송되지 않습니다.</li>
+        <li>브라우저 검색: 아이콘 위장 중 검색 화면에 입력한 단어는 사용자의 브라우저로 넘겨 검색합니다.</li>
+      </ul>
+      <p>각 사이트 · 서비스에는 일반적인 웹 접속처럼 휴대폰의 인터넷 주소(IP) 등 접속 기록이 남을 수 있으며, 이는 각 사이트 · 서비스의 정책을 따릅니다.</p>
       <h3>3. 휴대폰 기능</h3>
       <ul>
-        <li>공유 · 클립보드: 다른 앱에서 공유한 링크만 받습니다. 클립보드는 [붙여넣기]를 누를 때만 읽습니다.</li>
-        <li>알림: 백업 알림을 보내는 데만 쓰며, 휴대폰 안에서 예약합니다.</li>
-        <li>앱 잠금: 휴대폰의 지문 · 얼굴 인식 · 비밀번호 확인 기능을 씁니다. 앱은 생체 정보에 접근하지 않고 확인 결과만 받습니다.</li>
-        <li>파일: 사용자가 고른 곳에만 내보내기 파일을 저장하고, 사용자가 고른 파일만 가져옵니다.</li>
+        <li>공유 · 클립보드: 다른 앱에서 공유한 것만 받습니다. 클립보드는 [붙여넣기]를 누를 때만 읽습니다. 금고에서 복사한 값은 앱으로 돌아오면 클립보드에서 지웁니다.</li>
+        <li>사진 · 파일: 휴대폰의 사진 선택 창 · 파일 선택 창에서 사용자가 고른 것만 가져옵니다.</li>
+        <li>카메라: 금고 안에서 사진 · 영상을 찍을 때만 씁니다. 찍은 것은 갤러리에 남기지 않고 바로 금고에 암호화해 저장합니다.</li>
+        <li>마이크: 금고 안에서 녹음할 때만 씁니다. 녹음하는 동안에는 알림이 표시됩니다.</li>
+        <li>알림: 백업 알림, 녹음 중 알림에 씁니다. 백업 알림은 휴대폰 안에서 예약합니다.</li>
+        <li>잠금: 앱 잠금 · 금고 2차 인증에 휴대폰의 지문 · 얼굴 인식 · 비밀번호 확인 기능을 씁니다. 앱은 생체 정보에 접근하지 않고 확인 결과만 받습니다.</li>
+        <li>진동: 일부 동작을 알릴 때 씁니다.</li>
+        <li>화면 캡처 막기: 금고 화면은 캡처되지 않고, 최근 앱 화면에서도 가려집니다.</li>
       </ul>
       <h3>4. 백업</h3>
-      <p>휴대폰의 기본 백업(구글 계정 백업)이 켜져 있으면 앱 자료가 그 백업에 포함될 수 있으며, 이는 Google의 정책을 따릅니다.</p>
-      <h3>5. 제3자 제공 · 광고 · 분석</h3>
-      <p>앱은 광고, 사용 분석, 외부 로그인을 쓰지 않으며 자료를 제3자에게 제공하지 않습니다. 결제는 Google Play가 처리하며 앱은 결제 정보를 받지 않습니다.</p>
-      <h3>6. 자료 삭제</h3>
-      <p>앱을 지우면 휴대폰 안의 모든 자료가 함께 지워집니다. 내보내기 파일은 사용자가 직접 지워야 합니다.</p>
-      <h3>7. 개발자 · 문의</h3>
+      <ul>
+        <li>구글 드라이브 백업(선택): 사용자가 켜면 클립 백업과 금고 백업을 사용자 본인의 구글 드라이브 앱 전용 공간에 올립니다. 이 공간은 드라이브 화면이나 다른 앱에서 보이지 않습니다. 금고 백업은 금고의 복구 문구로 잠긴 채 올라가며, 개발자는 볼 수 없습니다. 드라이브에 올린 자료는 Google의 정책을 따릅니다.</li>
+        <li>파일로 내보내기: 사용자가 고른 곳에만 저장합니다. 금고 내보내기 파일은 복구 문구(원하면 패턴으로도)로만 열리게 잠깁니다.</li>
+        <li>휴대폰 기본 백업: 휴대폰의 구글 계정 백업이 켜져 있으면 클립 자료가 그 백업에 포함될 수 있습니다. 금고 자료는 포함하지 않습니다.</li>
+      </ul>
+      <h3>5. 안전한 공유(선택)</h3>
+      <p>사용자가 금고 항목을 공유하면, 그 항목만 공유 코드로 잠가 사용자 본인의 구글 드라이브에 올리고 링크를 만듭니다. 링크와 코드를 받은 사람만 클립포아 앱에서 열 수 있습니다. 사용자가 정한 기간이 지나거나 공유를 취소하면 드라이브의 파일을 지웁니다. 받은 사람이 저장을 허용받아 따로 저장한 사본은 그 사람의 휴대폰에 남습니다.</p>
+      <h3>6. 결제</h3>
+      <p>이용권 · 구독 결제는 Google Play가 처리하며, 앱은 결제 수단 정보를 받지 않습니다. 앱은 구매 상태 확인 결과만 받습니다.</p>
+      <h3>7. 제3자 제공 · 광고 · 분석</h3>
+      <p>앱은 광고와 사용 분석 도구를 쓰지 않으며, 사용자 자료를 개발자나 제3자에게 제공하지 않습니다. 구글 계정 연결은 사용자 본인의 드라이브를 쓰기 위한 것이며, 개발자는 계정 정보를 받지 않습니다.</p>
+      <h3>8. 자료 삭제</h3>
+      <ul>
+        <li>앱을 지우면 휴대폰 안의 모든 자료가 함께 지워집니다.</li>
+        <li>구글 드라이브의 백업은 앱 설정에서 지우거나, 구글 계정의 드라이브 설정에서 앱 연결을 끊어 지울 수 있습니다.</li>
+        <li>내보내기 파일은 사용자가 직접 지워야 합니다.</li>
+      </ul>
+      <h3>9. 개발자 · 문의</h3>
       <p>개발자: 아라온 (Araon)</p>
       <p>이메일: araon.apps@gmail.com</p>
-      <p>시행일: 2026.11.14</p>
+      <p>시행일: 2026.12.03</p>
     </section>
 
     <section id="en" lang="en">
       <h2>English</h2>
-      <p>Clipoa (the "app") does not collect your personal information.</p>
-      <h3>1. Information we collect</h3>
-      <p>The app has no sign-up and the developer runs no server. Everything you save, including links, titles, notes, moments and folders, is stored only on your phone and is never sent to the developer.</p>
+      <p>Clipoa (the "app") does not collect your personal information. The app has no sign-up and the developer runs no server.</p>
+      <h3>1. Data the app stores</h3>
+      <ul>
+        <li>Clip: links, titles, notes, start points and folders you save are stored only on your phone.</li>
+        <li>Vault: photos, videos, recordings, files and secrets (logins, cards and bank accounts, tokens and API keys, recovery codes, secure notes and more) are encrypted and stored on your phone. The vault key is derived only from your pattern, text password or recovery phrase together with your phone's security chip, so the developer cannot see vault contents.</li>
+        <li>This data never leaves your phone, except when you use the features in sections 2, 4 and 5 yourself, and is never sent to the developer.</li>
+      </ul>
       <h3>2. Internet use</h3>
-      <p>When you save a link or tap Fetch, the app connects directly to that link's page to get public information such as its title and preview image. It only connects to the sites of the links you save and to Google Play. The app connects to Google Play on your phone to buy or restore the lifetime pass and to check your purchase when it opens, following Google's policies. Those sites may record standard connection details such as your IP address, as with any web visit, under their own policies.</p>
+      <p>The app connects only to:</p>
+      <ul>
+        <li>Sites of links you save, to get public information such as the title and preview image when you save a link or tap Fetch.</li>
+        <li>Google Play, to buy or restore passes and subscriptions and to check your purchase when the app opens.</li>
+        <li>Your Google account and Google Drive, only when you turn on Drive backup or secure sharing (sections 4 and 5).</li>
+        <li>Araon's web page (araon-apps.github.io), when a secure share link is opened. The part of the link after <code>#</code> (the value that opens the share) is never sent to the web page.</li>
+        <li>Browser search: while the icon disguise is on, words typed in its search screen are passed to your browser to search.</li>
+      </ul>
+      <p>These sites and services may record standard connection details such as your IP address, as with any web visit, under their own policies.</p>
       <h3>3. Phone features</h3>
       <ul>
-        <li>Sharing and clipboard: the app only receives links you share to it, and reads the clipboard only when you tap Paste.</li>
-        <li>Notifications: used only for backup reminders, scheduled on your phone.</li>
-        <li>App lock: uses your phone's fingerprint, face or passcode check. The app never accesses biometric data and only receives the result.</li>
-        <li>Files: export files are saved only where you choose, and only files you pick are imported.</li>
+        <li>Sharing and clipboard: the app only receives what you share to it, and reads the clipboard only when you tap Paste. Values copied from the vault are cleared from the clipboard when you return to the app.</li>
+        <li>Photos and files: only items you pick in your phone's photo or file picker are imported.</li>
+        <li>Camera: used only to take photos and videos inside the vault. They are not saved to your gallery and are encrypted into the vault right away.</li>
+        <li>Microphone: used only to record inside the vault. A notification is shown while recording.</li>
+        <li>Notifications: used for backup reminders and the recording notification. Backup reminders are scheduled on your phone.</li>
+        <li>Lock: app lock and vault second-step check use your phone's fingerprint, face or passcode check. The app never accesses biometric data and only receives the result.</li>
+        <li>Vibration: used to signal some actions.</li>
+        <li>Screenshot blocking: vault screens cannot be captured and are hidden in the recent apps screen.</li>
       </ul>
       <h3>4. Backup</h3>
-      <p>If your phone's built-in backup (Google account backup) is on, app data may be included in it, following Google's policies.</p>
-      <h3>5. Third parties, ads and analytics</h3>
-      <p>The app uses no ads, analytics or third-party sign-in, and shares no data with third parties. Payments are handled by Google Play; the app never receives payment details.</p>
-      <h3>6. Deleting data</h3>
-      <p>Uninstalling the app deletes all data on your phone. Export files must be deleted by you.</p>
-      <h3>7. Developer and contact</h3>
+      <ul>
+        <li>Google Drive backup (optional): when you turn it on, Clip and Vault backups are uploaded to the app-only space of your own Google Drive, which is not visible in Drive or to other apps. Vault backups are uploaded locked with the vault's recovery phrase, and the developer cannot see them. Data on Drive follows Google's policies.</li>
+        <li>Export to file: saved only where you choose. Vault export files are locked so they open only with the recovery phrase (and, if you choose, your pattern).</li>
+        <li>Phone's built-in backup: if your phone's Google account backup is on, Clip data may be included in it. Vault data is not included.</li>
+      </ul>
+      <h3>5. Secure sharing (optional)</h3>
+      <p>When you share vault items, only those items are locked with a share code, uploaded to your own Google Drive, and a link is created. Only someone who has both the link and the code can open them in the Clipoa app. When the period you set ends or you cancel the share, the file is deleted from Drive. A copy the recipient was allowed to save and saved stays on their phone.</p>
+      <h3>6. Payments</h3>
+      <p>Passes and subscriptions are paid through Google Play; the app never receives payment details and only receives the purchase status.</p>
+      <h3>7. Third parties, ads and analytics</h3>
+      <p>The app uses no ads or analytics and shares no user data with the developer or third parties. The Google account connection is only used to access your own Drive; the developer does not receive your account information.</p>
+      <h3>8. Deleting data</h3>
+      <ul>
+        <li>Uninstalling the app deletes all data on your phone.</li>
+        <li>Google Drive backups can be deleted in the app settings, or by disconnecting the app in your Google account's Drive settings.</li>
+        <li>Export files must be deleted by you.</li>
+      </ul>
+      <h3>9. Developer and contact</h3>
       <p>Developer: Araon</p>
       <p>Email: araon.apps@gmail.com</p>
-      <p>Effective date: Nov 14, 2026</p>
+      <p>Effective date: Dec 3, 2026</p>
     </section>
 
   </main>
