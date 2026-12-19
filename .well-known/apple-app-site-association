@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["G73DY24FF7.com.araon.clipoa"],
+        "components": [
+          { "/": "/s/*", "comment": "Clipoa safe share links" }
+        ]
+      }
+    ]
+  }
+}
